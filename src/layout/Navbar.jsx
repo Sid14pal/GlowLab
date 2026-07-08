@@ -86,7 +86,7 @@ export const Navbar = () => {
                   <Link
                     key={link.label}
                     to={link.path}
-                    className={`text-xs uppercase tracking-widest font-semibold font-body transition-colors hover:text-primary ${
+                    className={`text-xs uppercase tracking-widest font-semibold font-body transition-colors nav-size hover:text-primary ${
                       isActive
                         ? "text-primary border-b border-primary pb-0.5"
                         : "text-text-dark"

@@ -95,6 +95,10 @@ h6 {
   border: 1px solid rgba(229, 231, 235, 0.5);
 }
 
+.nav-size {
+  font-size: 0.875rem; /* 14px */
+}
+
 .accent-secondary {
   accent-color: var(--color-secondary);
   background: #757373;
