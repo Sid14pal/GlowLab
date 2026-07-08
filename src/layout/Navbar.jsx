@@ -41,7 +41,7 @@ export const Navbar = () => {
     <>
       <div className="fixed top-0 left-0 right-0 z-40">
         {/* Announcement Bar */}
-        <div className="bg-secondary text-card-white py-2 px-4 text-center text-[10px] md:text-xs tracking-widest font-semibold font-body uppercase select-none">
+        <div className="bg-secondary text-card-white py-2 px-4 text-center text-[9px] md:text-xs tracking-widest font-semibold font-body uppercase select-none">
           ✨ Use Code <span className="underline font-bold">GLOW20</span> for
           20% off • Free Standard Shipping on Orders Over $50 ✨
         </div>

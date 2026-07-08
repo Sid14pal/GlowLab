@@ -29,12 +29,12 @@
 
 /* Base resets & typography rules */
 html {
-  font-size: 20px;
+  font-size: 18px;
 }
 
 @media (min-width: 768px) {
   html {
-    font-size: 20px;
+    font-size: 18px;
   }
 }
 
@@ -42,7 +42,7 @@ body {
   margin: 0;
   padding: 0;
   font-family: var(--font-body);
-  font-size: 20px;
+  font-size: 18px;
   line-height: 1.75;
   background-color: var(--color-bg-light);
   color: var(--color-text-dark);
