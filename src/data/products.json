@@ -1,0 +1,461 @@
+[
+  {
+    "id": 1,
+    "name": "Glass Skin Peptide Glaze",
+    "category": "Serums",
+    "price": 29,
+    "discount": 10,
+    "rating": 4.9,
+    "reviews": 1204,
+    "ingredients": ["Peptides", "Hyaluronic Acid", "Niacinamide"],
+    "benefits": ["Intense hydration", "Dewy glass finish", "Plumps fine lines"],
+    "skinType": ["Dry", "Sensitive", "Combination"],
+    "sizes": ["30ml", "50ml"],
+    "images": [
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=600&h=800&q=80",
+      "https://images.unsplash.com/photo-1552046122-03184de85e08?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "description": "A lightweight, dew-boosting peptide glaze that deeply hydrates, plumps, and leaves skin with a glassy, luminous sheen. Formulated with a clinical blend of triple-peptides and multi-weight hyaluronic acid to restore volume and support the skin's moisture barrier."
+  },
+  {
+    "id": 2,
+    "name": "Barrier Restore Cream",
+    "category": "Moisturizers",
+    "price": 32,
+    "discount": 0,
+    "rating": 4.8,
+    "reviews": 982,
+    "ingredients": ["Ceramides", "Hyaluronic Acid", "Squalane"],
+    "benefits": [
+      "Strengthens skin barrier",
+      "Locks in moisture",
+      "Soothes redness"
+    ],
+    "skinType": ["Dry", "Sensitive", "Combination", "Oily"],
+    "sizes": ["50ml", "100ml"],
+    "images": [
+      "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=600&h=800&q=80",
+      "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=600&h=800&q=80"
+    ],
+    "description": "An ultra-nourishing, fragrance-free daily moisturizer packed with three essential ceramides, squalane, and hyaluronic acid. It delivers long-lasting moisture, seals the skin barrier, and instantly calms irritation for a smooth, healthy complexion."
+  },
+  {
+    "id": 3,
+    "name": "Centella Gentle Gel Cleanser",
+    "category": "Cleanser",
+    "price": 22,
+    "discount": 15,
+    "rating": 4.7,
+    "reviews": 465,
+    "ingredients": ["Centella", "Green Tea", "Glycerin"],
+    "benefits": [
+      "Deeply cleanses without stripping",
+      "Calms reactive skin",
+      "Balances pH levels"
+    ],
+    "skinType": ["Acne", "Sensitive", "Dry", "Combination"],
+    "sizes": ["100ml", "150ml"],
+    "images": [
+      "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=600&h=800&q=80",
+      "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=600&h=800&q=80"
+    ],
+    "description": "A pH-balanced, non-foaming gel cleanser enriched with Centella Asiatica (Cica) and antioxidant-rich Green Tea. It sweeps away makeup, impurities, and excess oil while respecting the skin's natural lipid layer."
+  },
+  {
+    "id": 4,
+    "name": "C-Serum Brightening Concentrate",
+    "category": "Serums",
+    "price": 38,
+    "discount": 0,
+    "rating": 4.6,
+    "reviews": 811,
+    "ingredients": ["Vitamin C", "Ferulic Acid", "Vitamin E"],
+    "benefits": [
+      "Brightens dark spots",
+      "Evens out skin tone",
+      "Protects against UV damage"
+    ],
+    "skinType": ["Dry", "Oily", "Combination"],
+    "sizes": ["30ml"],
+    "images": [
+      "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=600&h=800&q=80",
+      "https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?auto=format&fit=crop&w=600&h=800&q=80"
+    ],
+    "description": "A potent 15% pure L-Ascorbic Acid serum enhanced with Ferulic Acid and Vitamin E. This lightweight fluid brightens dullness, fades hyperpigmentation, and neutralizes free radicals for an lit-from-within glow."
+  },
+  {
+    "id": 5,
+    "name": "Retinol Night Renewal Cream",
+    "category": "Night Cream",
+    "price": 45,
+    "discount": 20,
+    "rating": 4.8,
+    "reviews": 732,
+    "ingredients": ["Retinol", "Peptides", "Ceramides"],
+    "benefits": [
+      "Refines skin texture",
+      "Reduces fine lines",
+      "Boosts cell turnover"
+    ],
+    "skinType": ["Dry", "Oily", "Combination", "Acne"],
+    "sizes": ["30ml", "50ml"],
+    "images": [
+      "https://images.unsplash.com/photo-1552046122-03184de85e08?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1552046122-03184de85e08?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "description": "An advanced time-release 0.5% encapsulated retinol night cream. Formulated alongside firming peptides and ceramides to deliver dramatic anti-aging benefits overnight with minimal irritation and dryness."
+  },
+  {
+    "id": 6,
+    "name": "Multi-Ceramide Rich Moisturizer",
+    "category": "Moisturizers",
+    "price": 34,
+    "discount": 0,
+    "rating": 4.9,
+    "reviews": 512,
+    "ingredients": ["Ceramides", "Squalane", "Shea Butter"],
+    "benefits": [
+      "24-hour hydration",
+      "Heals cracked skin",
+      "Rich velvet texture"
+    ],
+    "skinType": ["Dry", "Sensitive"],
+    "sizes": ["50ml"],
+    "images": [
+      "https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?auto=format&fit=crop&w=600&h=800&q=80",
+      "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=600&h=800&q=80"
+    ],
+    "description": "A luxurious, velvety-rich cream designed to drench extremely dry or compromised skin with intense, long-lasting moisture. Features 5 key ceramides to replicate and restore natural skin lipids."
+  },
+  {
+    "id": 7,
+    "name": "Mineral SPF 50+ Daily Shield",
+    "category": "Moisturizers",
+    "price": 28,
+    "discount": 0,
+    "rating": 4.7,
+    "reviews": 653,
+    "ingredients": ["SPF", "Zinc Oxide", "Peptides"],
+    "benefits": [
+      "Broad spectrum protection",
+      "No white cast",
+      "Hydrating finish"
+    ],
+    "skinType": ["Dry", "Oily", "Combination", "Sensitive", "Acne"],
+    "sizes": ["50ml", "100ml"],
+    "images": [
+      "https://images.unsplash.com/photo-1601612628452-9e99ced43524?auto=format&fit=crop&w=600&h=800&q=80",
+      "https://images.unsplash.com/photo-1608248597481-496100c80836?auto=format&fit=crop&w=600&h=800&q=80"
+    ],
+    "description": "A physical sunscreen formulated with non-nano Zinc Oxide and protecting peptides. Offers SPF 50+ broad-spectrum defense while calming inflammation, evening texture, and providing a satin-skin base."
+  },
+  {
+    "id": 8,
+    "name": "Hyaluronic Acid Hydrating Plump",
+    "category": "Serums",
+    "price": 26,
+    "discount": 10,
+    "rating": 4.8,
+    "reviews": 1152,
+    "ingredients": ["Hyaluronic Acid", "Vitamin B5", "Niacinamide"],
+    "benefits": [
+      "Deeply plumps skin",
+      "Binds moisture instantly",
+      "Improves elasticity"
+    ],
+    "skinType": ["Dry", "Oily", "Combination", "Sensitive"],
+    "sizes": ["30ml", "50ml"],
+    "images": [
+      "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=600&h=800&q=80",
+      "https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?auto=format&fit=crop&w=600&h=800&q=80"
+    ],
+    "description": "A high-potency multi-weight Hyaluronic Acid booster. Infused with Vitamin B5 (Panthenol) to draw moisture deep into skin layers, smoothing out fine lines caused by dehydration."
+  },
+  {
+    "id": 9,
+    "name": "Squalane Purifying Cleansing Oil",
+    "category": "Cleanser",
+    "price": 24,
+    "discount": 0,
+    "rating": 4.6,
+    "reviews": 322,
+    "ingredients": ["Squalane", "Vitamin E", "Avocado Oil"],
+    "benefits": [
+      "Dissolves waterproof makeup",
+      "Rinses clean with no residue",
+      "Hydrates"
+    ],
+    "skinType": ["Dry", "Oily", "Combination", "Sensitive"],
+    "sizes": ["100ml", "150ml"],
+    "images": [
+      "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=600&h=800&q=80",
+      "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=600&h=800&q=80"
+    ],
+    "description": "A lightweight, antioxidant-rich cleansing oil that transforms into a milky emulsion to wash away sunscreen, sebum, and heavy makeup. Leaves skin deeply cleansed, velvety soft, and hydrated."
+  },
+
+  {
+    "id": 12,
+    "name": "Matcha Detox Clay Mask",
+    "category": "Masks",
+    "price": 28,
+    "discount": 0,
+    "rating": 4.8,
+    "reviews": 387,
+    "ingredients": ["Ceramides", "Hyaluronic Acid"],
+    "benefits": [
+      "Extracts blackheads",
+      "Reduces pore visibility",
+      "Calms breakouts"
+    ],
+    "skinType": ["Oily", "Acne", "Combination"],
+    "sizes": ["50ml", "100ml"],
+    "images": [
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=600&h=800&q=80",
+      "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=600&h=800&q=80"
+    ],
+    "description": "A non-drying, whipped clay treatment infused with organic Japanese Matcha and Kaolin clay. It absorbs excess sebum, detoxifies pores, and replenishes skin with rich botanical minerals."
+  },
+  {
+    "id": 13,
+    "name": "Bakuchiol Youth Elixir Serum",
+    "category": "Serums",
+    "price": 42,
+    "discount": 10,
+    "rating": 4.7,
+    "reviews": 560,
+    "ingredients": ["Peptides", "Ceramides"],
+    "benefits": [
+      "Gentle retinol alternative",
+      "Firms sagging contours",
+      "Improves elasticity"
+    ],
+    "skinType": ["Dry", "Sensitive", "Combination", "Oily"],
+    "sizes": ["30ml"],
+    "images": [
+      "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=600&h=800&q=80",
+      "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=600&h=800&q=80"
+    ],
+    "description": "A plant-based anti-aging serum crafted with 1% Bakuchiol. Replicates retinol's firming and refining power while protecting skin from oxidation, completely free from peeling or irritation."
+  },
+  {
+    "id": 14,
+    "name": "Overnight Recovery Sleeping Mask",
+    "category": "Night Cream",
+    "price": 36,
+    "discount": 0,
+    "rating": 4.9,
+    "reviews": 489,
+    "ingredients": ["Ceramides", "Hyaluronic Acid", "Peptides"],
+    "benefits": [
+      "Repairs overnight water loss",
+      "Restores bounce",
+      "Relieves tight skin"
+    ],
+    "skinType": ["Dry", "Sensitive", "Combination"],
+    "sizes": ["50ml", "100ml"],
+    "images": [
+      "https://images.unsplash.com/photo-1567721913486-6585f069b332?q=80&w=688&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=600&h=800&q=80"
+    ],
+    "description": "A cushiony leave-on sleeping mask loaded with multi-peptides and skin-identical lipids. Works with your skin's circadian rhythm to deliver deep nourishment, waking up to rested, pillowy skin."
+  },
+  {
+    "id": 15,
+    "name": "Hydration Boost Gel Moisturizer",
+    "category": "Moisturizers",
+    "price": 29,
+    "discount": 0,
+    "rating": 4.6,
+    "reviews": 602,
+    "ingredients": ["Hyaluronic Acid", "Niacinamide"],
+    "benefits": [
+      "Weightless bounce texture",
+      "Controls oil",
+      "Instant cool relief"
+    ],
+    "skinType": ["Oily", "Combination", "Acne"],
+    "sizes": ["50ml"],
+    "images": [
+      "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=600&h=800&q=80",
+      "https://images.unsplash.com/photo-1601612628452-9e99ced43524?auto=format&fit=crop&w=600&h=800&q=80"
+    ],
+    "description": "A refreshing, oil-free water gel that bursts into hydration upon contact. Powered by cucumber extracts and hyaluronic acid to clarify, refresh, and lock moisture without clogging pores."
+  },
+  {
+    "id": 16,
+    "name": "Caffeine Depuffing Eye Serum",
+    "category": "Eye Care",
+    "price": 24,
+    "discount": 0,
+    "rating": 4.5,
+    "reviews": 718,
+    "ingredients": ["Hyaluronic Acid", "Peptides"],
+    "benefits": [
+      "Reduces dark circles",
+      "Depuffs swollen eyes",
+      "Firms eye contours"
+    ],
+    "skinType": ["Dry", "Oily", "Combination", "Sensitive"],
+    "sizes": ["15ml", "30ml"],
+    "images": [
+      "https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?auto=format&fit=crop&w=600&h=800&q=80",
+      "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=600&h=800&q=80"
+    ],
+    "description": "A highly concentrated eye serum loaded with 5% pure caffeine and EGCG. Noticeably reduces water retention and vascular shadows around the eye orbital for a refreshed, wide-awake look."
+  },
+  {
+    "id": 17,
+    "name": "Salicylic Balancing Gel Cleanser",
+    "category": "Cleanser",
+    "price": 20,
+    "discount": 10,
+    "rating": 4.6,
+    "reviews": 534,
+    "ingredients": ["Ceramides"],
+    "benefits": [
+      "Combats breakouts",
+      "Refines pores",
+      "Reduces sebum secretion"
+    ],
+    "skinType": ["Oily", "Acne", "Combination"],
+    "sizes": ["100ml", "150ml"],
+    "images": [
+      "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=600&h=800&q=80",
+      "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=600&h=800&q=80"
+    ],
+    "description": "A targeted exfoliating cleanser featuring 2% Salicylic Acid (BHA). It works deep within the pore lining to clear blackheads, regulate excess sebum, and prevent acne lesions."
+  },
+  {
+    "id": 18,
+    "name": "Vitamin C Glow Face Mask",
+    "category": "Masks",
+    "price": 30,
+    "discount": 0,
+    "rating": 4.7,
+    "reviews": 245,
+    "ingredients": ["Vitamin C", "Peptides", "Ceramides"],
+    "benefits": [
+      "Fades fatigue",
+      "Brightens skin cell layer",
+      "Smoothes dry flakes"
+    ],
+    "skinType": ["Dry", "Combination", "Oily"],
+    "sizes": ["50ml"],
+    "images": [
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=600&h=800&q=80",
+      "https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?auto=format&fit=crop&w=600&h=800&q=80"
+    ],
+    "description": "A clay-infused radiance-boosting mask formulated with Kakadu plum (rich in Vitamin C) and brightening botanicals. Smooths skin, wipes away dull surface cells, and reveals a vibrant complexion in 10 minutes."
+  },
+  {
+    "id": 19,
+    "name": "Ultra-Nourishing Body Balm",
+    "category": "Moisturizers",
+    "price": 26,
+    "discount": 0,
+    "rating": 4.8,
+    "reviews": 312,
+    "ingredients": ["Ceramides", "Hyaluronic Acid"],
+    "benefits": [
+      "Heals dry scaly limbs",
+      "Softens rough elbows",
+      "Velvet non-greasy glow"
+    ],
+    "skinType": ["Dry", "Sensitive"],
+    "sizes": ["100ml", "200ml"],
+    "images": [
+      "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=600&h=800&q=80",
+      "https://images.unsplash.com/photo-1598440947596-f335dc12e22c?auto=format&fit=crop&w=600&h=800&q=80"
+    ],
+    "description": "A rich daily body moisturizing balm packed with essential fatty acids, lipids, and colloidal oats. It absorbs instantly to wrap dry skin in a comforting, replenishing blanket."
+  },
+  {
+    "id": 20,
+    "name": "Probiotic Barrier Soothing Mist",
+    "category": "Serums",
+    "price": 22,
+    "discount": 0,
+    "rating": 4.5,
+    "reviews": 187,
+    "ingredients": ["Niacinamide", "Hyaluronic Acid"],
+    "benefits": [
+      "Instantly relieves heat",
+      "Balances skin microbiome",
+      "Locks setting makeup"
+    ],
+    "skinType": ["Dry", "Oily", "Combination", "Sensitive"],
+    "sizes": ["50ml", "100ml"],
+    "images": [
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=600&h=800&q=80",
+      "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=600&h=800&q=80"
+    ],
+    "description": "A fine-mist probiotic treatment designed to feed the skin's healthy microflora. Formulated with lactobacillus ferment and niacinamide to instantly quiet redness, calm flaring, and restore tone."
+  },
+  {
+    "id": 21,
+    "name": "Peptide Complex Wrinkle Cream",
+    "category": "Night Cream",
+    "price": 48,
+    "discount": 15,
+    "rating": 4.9,
+    "reviews": 658,
+    "ingredients": ["Peptides", "Ceramides", "Hyaluronic Acid"],
+    "benefits": [
+      "Visibly lifts jawline",
+      "Supports natural collagen",
+      "Deep multi-layer repair"
+    ],
+    "skinType": ["Dry", "Combination", "Oily"],
+    "sizes": ["50ml"],
+    "images": [
+      "https://images.unsplash.com/photo-1567721913486-6585f069b332?q=80&w=688&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1567721913486-6585f069b332?q=80&w=688&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "description": "An intensive anti-aging night cream loaded with nine unique signal peptides, copper gluconate, and cellular nutrients. It encourages collagen production, firming contours and restructuring saggy skin."
+  },
+  {
+    "id": 22,
+    "name": "Rosewater Hydrating Toner Mist",
+    "category": "Serums",
+    "price": 18,
+    "discount": 0,
+    "rating": 4.6,
+    "reviews": 402,
+    "ingredients": ["Hyaluronic Acid"],
+    "benefits": [
+      "Refreshes face",
+      "Tightens open pores",
+      "Soothes dry patches"
+    ],
+    "skinType": ["Dry", "Oily", "Combination", "Sensitive"],
+    "sizes": ["100ml"],
+    "images": [
+      "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=600&h=800&q=80",
+      "https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?auto=format&fit=crop&w=600&h=800&q=80"
+    ],
+    "description": "A pure, organically distilled Damask Rose Hydrosol mist infused with hydrating aloe juice. Instantly cools irritated skin, resets facial hydration, and leaves a delicate natural botanical scent."
+  },
+  {
+    "id": 23,
+    "name": "Soothing Oats Moisture Mask",
+    "category": "Masks",
+    "price": 26,
+    "discount": 0,
+    "rating": 4.8,
+    "reviews": 321,
+    "ingredients": ["Ceramides", "Hyaluronic Acid"],
+    "benefits": [
+      "Extinguishes itchy patches",
+      "Reduces flaking",
+      "Soothes skin barrier"
+    ],
+    "skinType": ["Dry", "Sensitive"],
+    "sizes": ["50ml", "100ml"],
+    "images": [
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=600&h=800&q=80",
+      "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=600&h=800&q=80"
+    ],
+    "description": "A comforting, cream-based mask formulated with 5% colloidal oat flour and beta-glucans. Restores damaged skin barriers and offers quick calming relief to itchy or inflamed eczema-prone skin."
+  }
+]
